@@ -24,3 +24,7 @@ _Nominations are entered here once they've been seconded and accepted._
   * Nominated by Raquel Moss
   * Seconded Daniel Fone
 
+* Amanda Wagener
+  * Nominated by Daniel Fone
+  * Seconded Juri Hahn
+
