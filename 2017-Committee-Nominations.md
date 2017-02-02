@@ -32,3 +32,6 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Nominated by Philip Arndt
   * Seconded Amanda Wagener
 
+* Philip Arndt
+  * Nominated by Andrew Pett
+  * Seconded by Bardoe Besselaar
