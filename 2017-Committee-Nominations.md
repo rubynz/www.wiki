@@ -1,4 +1,4 @@
-_Nominations are entered here once they've been seconded and accepted._
+_Nominations are entered here once they've been seconded and accepted._ There are currently 4 general member positions in addition to the offices, but this number is reviewed at each AGM.
 
 ## President
 
@@ -27,4 +27,8 @@ _Nominations are entered here once they've been seconded and accepted._
 * Amanda Wagener
   * Nominated by Daniel Fone
   * Seconded Juri Hahn
+
+* Patrick Davey
+  * Nominated by Philip Arndt
+  * Seconded Amanda Wagener
 
