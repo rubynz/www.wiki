@@ -32,6 +32,12 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Nominated by Philip Arndt
   * Seconded Amanda Wagener
 
+* Max Hung
+  * Nominated by Juri Hahn
+  * Seconded by Daniel Fone
+
+## Withdrawn
+
 * Philip Arndt
   * Nominated by Andrew Pett
   * Seconded by Bardoe Besselaar
