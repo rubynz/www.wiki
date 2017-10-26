@@ -17,3 +17,5 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Radio NZ|http://www.radionz.co.nz/|Wellington|
 |Redshield|https://www.redshield.co|Wellington|
 |vWork|https://www.vworkapp.com/|Auckland|
+
+Also note there are two PRs, [#26](https://github.com/nzruby/www/pull/26) and [#10](https://github.com/nzruby/www/pull/10), which have gone stale but effectively wanted to achieve the same thing. 
