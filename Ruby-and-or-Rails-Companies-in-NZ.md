@@ -17,6 +17,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Melon Health|https://www.melonhealth.com/|Wellington|
 |ora|https://orahq.com|Auckland|
 |PaperKite|https://paperkite.co.nz|Wellington|
+|PocketSmith|https://www.pocketsmith.com|Dunedin, Thames, remote|
 |Rabid Technologies|http://www.rabid.co.nz/|Wellington & Auckland|
 |Radio NZ|http://www.radionz.co.nz/|Wellington|
 |Redshield|https://www.redshield.co|Wellington|
