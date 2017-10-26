@@ -12,6 +12,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |GeoOp|https://www.geoop.co.nz|Auckland|
 |Goodnest|https://www.goodnest.co.nz|Auckland|
 |Harmoney|https://www.harmoney.co.nz/|Auckland|
+|Hashbang|https://www.hashbang.co.nz/|Wellington|
 |IVHQ|https://www.volunteerhq.org/|New Plymouth & Auckland|
 |Loyalty NZ (Fly Buys)|https://www.loyalty.co.nz/|Wellington & Auckland|
 |Melon Health|https://www.melonhealth.com/|Wellington|
