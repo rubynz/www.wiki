@@ -1,9 +1,19 @@
-Here is a list of companies in NZ who use Ruby and/or Rails day to day.
+Here is a list of companies in NZ who use Ruby and/or Rails day to day. This could be helpful for job hunters.
 
-|Name|URL|
-|----|---|
-|Abletech|https://abletech.nz/|
-|Harmoney|https://www.harmoney.co.nz/|
-|Powershop|https://www.powershop.co.nz/|
-|Flick Electric|https://www.flickelectric.co.nz/|
-|Radio NZ|http://www.radionz.co.nz/|
+**This list is probably out of date.**<br />
+**Listings here do not represent endorsement by the Ruby NZ community.**
+
+|Name|URL|Location(s)|
+|----|---|--|
+|90Seconds|http://90seconds.tv/|Auckland|
+|Abletech|https://abletech.nz/|Wellington|
+|Flux Federation (Powershop)|https://www.powershop.co.nz/|Wellington|
+|Flick Electric|https://www.flickelectric.co.nz/|Wellington|
+|GeoOp|https://www.geoop.co.nz|Auckland|
+|Goodnest|https://www.goodnest.co.nz|Auckland|
+|Harmoney|https://www.harmoney.co.nz/|Auckland|
+|IVHQ|https://www.volunteerhq.org/|New Plymouth & Auckland|
+|ora|https://orahq.com|Auckland|
+|Radio NZ|http://www.radionz.co.nz/|Wellington|
+|Redshield|https://www.redshield.co|Wellington|
+|vWork|https://www.vworkapp.com/|Auckland|
