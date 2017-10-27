@@ -22,7 +22,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Rabid Technologies|http://www.rabid.co.nz/|Wellington & Auckland|
 |Radio NZ|http://www.radionz.co.nz/|Wellington|
 |Redshield|https://www.redshield.co|Wellington|
-|Sailthru (Carnival)|https://carnival.io|Wellington, New York, San Franciso|
+|Sailthru (Carnival)|http://carnival.io|Wellington, New York, San Francisco|
 |Stembolt|https://stembolt.com|Christchurch, Canada, Germany|
 |Storypark|https://www.storypark.com|Wellington|
 |ThunderMaps|https://www.thundermaps.com/|Wellington|
