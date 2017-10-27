@@ -7,8 +7,8 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |----|---|--|
 |90Seconds|http://90seconds.tv/|Auckland|
 |Abletech|https://abletech.nz/|Wellington|
-|Flux Federation (Powershop)|https://www.powershop.co.nz/|Wellington|
 |Flick Electric|https://www.flickelectric.co.nz/|Wellington|
+|Flux Federation (Powershop)|https://www.powershop.co.nz/|Wellington|
 |GeoOp|https://www.geoop.co.nz|Auckland|
 |Goodnest|https://www.goodnest.co.nz|Auckland|
 |Harmoney|https://www.harmoney.co.nz/|Auckland|
@@ -17,16 +17,17 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Loyalty NZ (Fly Buys)|https://www.loyalty.co.nz/|Wellington & Auckland|
 |Melon Health|https://www.melonhealth.com/|Wellington|
 |NZX|https://www.nzx.com/|Wellington|
-|ora|https://orahq.com|Auckland|
 |PaperKite|https://paperkite.co.nz|Wellington|
 |PocketSmith|https://www.pocketsmith.com|Dunedin, Thames, remote|
 |Rabid Technologies|http://www.rabid.co.nz/|Wellington & Auckland|
 |Radio NZ|http://www.radionz.co.nz/|Wellington|
 |Redshield|https://www.redshield.co|Wellington|
+|Sailthru (Carnival)|https://carnival.io|Wellington, New York, San Franciso|
 |Stembolt|https://stembolt.com|Christchurch, Canada, Germany|
 |Storypark|https://www.storypark.com|Wellington|
 |ThunderMaps|https://www.thundermaps.com/|Wellington|
 |Touchtech|https://touchtechlabs.com/|Wellington, Melbourne|
+|ora|https://orahq.com|Auckland|
 |vWork|https://www.vworkapp.com/|Auckland|
 
 
