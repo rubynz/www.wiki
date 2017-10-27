@@ -16,6 +16,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |IVHQ|https://www.volunteerhq.org/|New Plymouth & Auckland|
 |Loyalty NZ (Fly Buys)|https://www.loyalty.co.nz/|Wellington & Auckland|
 |Melon Health|https://www.melonhealth.com/|Wellington|
+|NZX|https://www.nzx.com/|Wellington|
 |ora|https://orahq.com|Auckland|
 |PaperKite|https://paperkite.co.nz|Wellington|
 |PocketSmith|https://www.pocketsmith.com|Dunedin, Thames, remote|
@@ -24,10 +25,9 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Redshield|https://www.redshield.co|Wellington|
 |Stembolt|https://stembolt.com|Christchurch, Canada, Germany|
 |Storypark|https://www.storypark.com|Wellington|
+|ThunderMaps|https://www.thundermaps.com/|Wellington|
 |Touchtech|https://touchtechlabs.com/|Wellington, Melbourne|
 |vWork|https://www.vworkapp.com/|Auckland|
-|NZX|https://www.nzx.com/|Wellinton|
-|ThunderMaps|https://www.thundermaps.com/|Wellinton|
 
 
 Also note there are two PRs, [#26](https://github.com/nzruby/www/pull/26) and [#10](https://github.com/nzruby/www/pull/10), which have gone stale but effectively wanted to achieve the same thing. 
