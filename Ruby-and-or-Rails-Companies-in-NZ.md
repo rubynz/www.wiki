@@ -3,33 +3,33 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 **This list is probably out of date.**<br />
 **Listings here do not represent endorsement by the Ruby NZ community.**
 
-|Name|URL|Location(s)|
-|----|---|--|
-|90Seconds|http://90seconds.tv/|Auckland|
-|Abletech|https://abletech.nz/|Wellington|
-|Flick Electric|https://www.flickelectric.co.nz/|Wellington|
-|Flux Federation (Powershop)|https://www.powershop.co.nz/|Wellington|
-|GeoOp|https://www.geoop.co.nz|Auckland|
-|Goodnest|https://www.goodnest.co.nz|Auckland|
-|Harmoney|https://www.harmoney.co.nz/|Auckland|
-|Hashbang|http://www.hashbang.co.nz/|Wellington|
-|IVHQ|https://www.volunteerhq.org/|New Plymouth & Auckland|
-|Loyalty NZ (Fly Buys)|https://www.loyalty.co.nz/|Wellington & Auckland|
-|Melon Health|https://www.melonhealth.com/|Wellington|
-|NZX|https://www.nzx.com/|Wellington|
-|ora|https://orahq.com|Auckland|
-|PaperKite|https://paperkite.co.nz|Wellington|
-|PocketSmith|https://www.pocketsmith.com|Dunedin, Thames, remote|
-|Rabid Technologies|http://www.rabid.co.nz/|Wellington & Auckland|
-|Radio NZ|http://www.radionz.co.nz/|Wellington|
-|Redshield|https://www.redshield.co|Wellington|
-|Sailthru (Carnival)|http://carnival.io|Wellington, New York, San Francisco|
-|Stembolt|https://stembolt.com|Christchurch, Canada, Germany|
-|Storypark|https://www.storypark.com|Wellington|
-|ThunderMaps|https://www.thundermaps.com/|Wellington|
-|Touchtech|https://touchtechlabs.com/|Wellington, Melbourne|
-|Trineo|https://trineo.co.nz/|Christchurch, Auckland, Sydney, Boulder|
-|vWork|https://www.vworkapp.com/|Auckland|
+|Name|Location(s)|
+|---|---|
+|[90Seconds](http://90seconds.tv/)|Auckland|
+|[Abletech](https://abletech.nz/)|Wellington|
+|[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
+|[Flux Federation (Powershop)](https://www.powershop.co.nz/)|Wellington|
+|[GeoOp](https://www.geoop.co.nz)|Auckland|
+|[Goodnest](https://www.goodnest.co.nz)|Auckland|
+|[Harmoney](https://www.harmoney.co.nz/)|Auckland|
+|[Hashbang](http://www.hashbang.co.nz/)|Wellington|
+|[IVHQ](https://www.volunteerhq.org/)|New Plymouth & Auckland|
+|[Loyalty NZ (Fly Buys)](https://www.loyalty.co.nz/)|Wellington & Auckland|
+|[Melon Health](https://www.melonhealth.com/)|Wellington|
+|[NZX](https://www.nzx.com/)|Wellington|
+|[ora](https://orahq.com)|Auckland|
+|[PaperKite](https://paperkite.co.nz)|Wellington|
+|[PocketSmith](https://www.pocketsmith.com)|Dunedin, Thames, remote|
+|[Rabid Technologies](http://www.rabid.co.nz/)|Wellington & Auckland|
+|[Radio NZ](http://www.radionz.co.nz/)|Wellington|
+|[Redshield](https://www.redshield.co)|Wellington|
+|[Sailthru (Carnival)](http://carnival.io)|Wellington, New York, San Francisco|
+|[Stembolt](https://stembolt.com)|Christchurch, Canada, Germany|
+|[Storypark](https://www.storypark.com)|Wellington|
+|[ThunderMaps](https://www.thundermaps.com/)|Wellington|
+|[Touchtech](https://touchtechlabs.com/)|Wellington, Melbourne|
+|[Trineo](https://trineo.co.nz/)|Christchurch, Auckland, Sydney, Boulder|
+|[vWork](https://www.vworkapp.com/)|Auckland|
 
 
 Also note there are two PRs, [#26](https://github.com/nzruby/www/pull/26) and [#10](https://github.com/nzruby/www/pull/10), which have gone stale but effectively wanted to achieve the same thing. 
