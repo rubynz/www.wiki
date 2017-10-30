@@ -17,6 +17,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Loyalty NZ (Fly Buys)|https://www.loyalty.co.nz/|Wellington & Auckland|
 |Melon Health|https://www.melonhealth.com/|Wellington|
 |NZX|https://www.nzx.com/|Wellington|
+|ora|https://orahq.com|Auckland|
 |PaperKite|https://paperkite.co.nz|Wellington|
 |PocketSmith|https://www.pocketsmith.com|Dunedin, Thames, remote|
 |Rabid Technologies|http://www.rabid.co.nz/|Wellington & Auckland|
@@ -28,7 +29,6 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |ThunderMaps|https://www.thundermaps.com/|Wellington|
 |Touchtech|https://touchtechlabs.com/|Wellington, Melbourne|
 |Trineo|https://trineo.co.nz/|Christchurch, Auckland, Sydney, Boulder|
-|ora|https://orahq.com|Auckland|
 |vWork|https://www.vworkapp.com/|Auckland|
 
 
