@@ -14,6 +14,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Harmoney](https://www.harmoney.co.nz/)|Auckland|
 |[Hashbang](http://www.hashbang.co.nz/)|Wellington|
 |[IVHQ](https://www.volunteerhq.org/)|New Plymouth & Auckland|
+|[Lil Regie](https://lilregie.com/)|Wellington & Auckland|
 |[Loyalty NZ (Fly Buys)](https://www.loyalty.co.nz/)|Wellington & Auckland|
 |[Melon Health](https://www.melonhealth.com/)|Wellington|
 |[NZX](https://www.nzx.com/)|Wellington|
