@@ -18,6 +18,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Loyalty NZ (Fly Buys)](https://www.loyalty.co.nz/)|Wellington & Auckland|
 |[Melon Health](https://www.melonhealth.com/)|Wellington|
 |[NZX](https://www.nzx.com/)|Wellington|
+|[Optimal Workshop](https://www.optimalworkshop.com/)|Wellington|
 |[ora](https://orahq.com)|Auckland|
 |[PaperKite](https://paperkite.co.nz)|Wellington|
 |[PocketSmith](https://www.pocketsmith.com)|Dunedin, Thames, remote|
