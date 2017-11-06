@@ -30,6 +30,3 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Touchtech](https://touchtechlabs.com/)|Wellington, Melbourne|
 |[Trineo](https://trineo.co.nz/)|Christchurch, Auckland, Sydney, Boulder|
 |[vWork](https://www.vworkapp.com/)|Auckland|
-
-
-Also note there are two PRs, [#26](https://github.com/nzruby/www/pull/26) and [#10](https://github.com/nzruby/www/pull/10), which have gone stale but effectively wanted to achieve the same thing. 
