@@ -2,6 +2,7 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
 
 ## President
 
+*
 
 ## Secretary
 
