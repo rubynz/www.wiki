@@ -2,7 +2,9 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
 
 ## President
 
-*
+* Charles Peach
+  * Nominated by Daniel Fone
+  * Seconded by Philip Arndt
 
 ## Secretary
 
