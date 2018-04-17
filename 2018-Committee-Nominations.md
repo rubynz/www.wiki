@@ -16,7 +16,9 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
 
 ## General
 
-*
+* Charlie Ablett
+  * Nominated by Merrin Macleod
+  * Seconded by Steve Hoeksema
 
 ## Withdrawn
 
