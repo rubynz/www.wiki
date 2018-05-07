@@ -26,6 +26,14 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Nominated by Max Hung
   * Seconded by Nick Malcolm
 
+* Samuel Williams 
+  * Nominated by 'bardbess'
+  * Seconded by Theo Morra / Philip Arndt
+
+* Aimee Legge 
+  * Nominated by Philip Arndt
+  * Seconded by Merrin Macleod
+
 ## Withdrawn
 
 * 
