@@ -20,6 +20,10 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Nominated by Merrin Macleod
   * Seconded by Steve Hoeksema
 
+* Juri Hahn 
+  * Nominated by Max Hung
+  * Seconded by Nick Malcolm
+
 ## Withdrawn
 
 * 
