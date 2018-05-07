@@ -14,7 +14,9 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
 
 ## Treasurer
 
-*
+* Steve Hoeksema
+  * Nominated by Amanda Wagener
+  * Seconded by Charlie Ablett
 
 ## General
 
@@ -27,7 +29,7 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Seconded by Nick Malcolm
 
 * Samuel Williams 
-  * Nominated by 'bardbess'
+  * Nominated by Bardoe Besselaar
   * Seconded by Theo Morra / Philip Arndt
 
 * Aimee Legge 
