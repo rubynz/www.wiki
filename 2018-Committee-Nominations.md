@@ -8,7 +8,9 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
 
 ## Secretary
 
-* 
+* Mai Nguyen
+  * Nominated by Philip Arndt
+  * Seconded by Daniel Fone
 
 ## Treasurer
 
