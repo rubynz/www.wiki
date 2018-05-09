@@ -32,10 +32,8 @@ _Nominations are entered here once they've been seconded and accepted._ There ar
   * Nominated by Bardoe Besselaar
   * Seconded by Theo Morra / Philip Arndt
 
+## Withdrawn
+
 * Aimee Legge 
   * Nominated by Philip Arndt
   * Seconded by Merrin Macleod
-
-## Withdrawn
-
-* 
