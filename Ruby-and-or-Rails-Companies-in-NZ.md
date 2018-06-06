@@ -6,7 +6,8 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |Name|Location(s)|
 |---|---|
 |[90Seconds](http://90seconds.tv/)|Auckland|
-|[Abletech](https://abletech.nz/)|Wellington|
+|[Abletech](https://boost.co.nz/)|Wellington|
+|[Boost](https://abletech.nz/)|Wellington|
 |[Comprehensive Care](http://www.comprehensivecare.co.nz/)|Auckland|
 |[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
 |[Flux Federation (Powershop)](https://www.powershop.co.nz/)|Wellington|
