@@ -28,9 +28,9 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Radio NZ](http://www.radionz.co.nz/)|Wellington|
 |[Redshield](https://www.redshield.co)|Wellington|
 |[Sailthru (Carnival)](http://carnival.io)|Wellington, New York, San Francisco|
+|[Springload](https://springload.co.nz/)|Wellington|
 |[Stembolt](https://stembolt.com)|Christchurch, Canada, Germany|
 |[Storypark](https://www.storypark.com)|Wellington|
 |[ThunderMaps](https://www.thundermaps.com/)|Wellington|
-|[Touchtech](https://touchtechlabs.com/)|Wellington, Melbourne|
 |[Trineo](https://trineo.co.nz/)|Christchurch, Auckland, Sydney, Boulder|
 |[vWork](https://www.vworkapp.com/)|Auckland|
