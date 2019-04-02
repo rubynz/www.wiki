@@ -20,10 +20,6 @@ _Nominations are entered here once they've been seconded and accepted._ By laws 
 
 ## General
 
-* Charles Peach
-  * Nominated by Andrew Pett
-  * Seconded by Mai Nguyen
-
 * Mathew Hartley
   * Nominated by Nahum Wild
   * Seconded by Mai Nguyen / Merrin Macleod
@@ -45,3 +41,7 @@ _Nominations are entered here once they've been seconded and accepted._ By laws 
 * Natasha Dowse for General Committee
   * Nominated by Merrin Macleod
   * Seconded by Steve Hoeksema
+
+* Charles Peach
+  * Nominated by Andrew Pett
+  * Seconded by Mai Nguyen
