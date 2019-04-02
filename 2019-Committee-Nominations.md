@@ -42,6 +42,6 @@ _Nominations are entered here once they've been seconded and accepted._ By laws 
   * Nominated by Merrin Macleod
   * Seconded by Steve Hoeksema
 
-* Charles Peach
+* Charles Peach for General Committee
   * Nominated by Andrew Pett
   * Seconded by Mai Nguyen
