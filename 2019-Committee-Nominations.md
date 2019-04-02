@@ -32,6 +32,10 @@ _Nominations are entered here once they've been seconded and accepted._ By laws 
   * Nominated by Nahum Wild
   * Seconded by Merrin Macleod
 
+* Rebecca Pinheiro
+  * Nominated by Juri Hahn
+  * Seconded by Merrin Macleod / Max Hung
+
 ## Withdrawn
 
 * Philip Arndt for President
