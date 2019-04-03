@@ -1,4 +1,4 @@
-_Nominations are entered here once they've been seconded and accepted._ By laws require at least 3 general member positions in addition to the offices.
+_Nominations are entered here once they've been seconded and accepted._ Bylaws require at least 3 general member positions in addition to the offices.
 
 ## President
 
