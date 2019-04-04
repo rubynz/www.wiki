@@ -30,11 +30,11 @@ _Nominations are entered here once they've been seconded and accepted._ Bylaws r
 
 * Rebecca Pinheiro
   * Nominated by Juri Hahn
-  * Seconded by Max Hung
+  * Seconded by Merrin Macleod / Max Hung
 
 * Anthony Mace
   * Nominated by Juri Hahn
-  * Seconded by Merrin Macleod / Max Hung
+  * Seconded by Max Hung
 
 ## Withdrawn
 
