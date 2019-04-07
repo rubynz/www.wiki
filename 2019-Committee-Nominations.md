@@ -2,7 +2,7 @@ _Nominations are entered here once they've been seconded and accepted._ Bylaws r
 
 ## President
 
-* Merrin MacLeod
+* Merrin Macleod
   * Nominated by Mathew Hartley
   * Seconded by Nahum Wild / Amanda Wagener
 
@@ -44,7 +44,7 @@ _Nominations are entered here once they've been seconded and accepted._ Bylaws r
 
 * Philip Arndt for President
   * Nominated by Charles Peach
-  * Seconded by Merrin Macleod
+  * Seconded by Andrew Pett / Nahum Wild
 
 * Natasha Dowse for General Committee
   * Nominated by Merrin Macleod
