@@ -1,0 +1,5 @@
+# 2019 Committee minutes
+
+This page serves as an index to the committee minutes released to the public. For any questions, concerns or suggestions in relation to the minutes please feel free to email [secretary@ruby.nz](mailto:secretary@ruby.nz). Otherwise get in touch with a committee member [here](https://ruby.nz/#current-committee)
+
+* 2019-04-11 Committee meeting: Awaiting approval
