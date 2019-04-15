@@ -43,7 +43,7 @@
   * Motion to include this meeting in aforementioned process
     * Carried unanimously
 * Discuss community behaviour
-  * Motion to form subcommittee to review CoC, investigate and improve online community and moderation
+  * **Motion to form subcommittee to review CoC, investigate and improve online community and moderation**
     * **Carried unanimously**
     * Who to join: Anthony Laura Mathew Pete
     * Subcommittee to give proposal to full committee for approval
@@ -51,9 +51,9 @@
     * Merrin explains previous setup (rotation) and moderation policy
     * Discussion on sharing moderation happenings in new moderation channel.
     * Discussion about committees being sidetracked by moderation & CoC
-    * Motion to set up new moderation channel to centralise discussion and provide support to points of contact
+    * **Motion to set up new moderation channel to centralise discussion and provide support to points of contact**
       * **Carried unanimously**
-    * Motion to assign Anthony, Matt, Rebecca, Andrew (volunteers) as points of contact
+    * **Motion to assign Anthony, Matt, Rebecca, Andrew (volunteers) as points of contact**
       * **Carried unanimously**
       * Role of receiving complaints, communicating situations in moderation channel
   * Discuss announcement; thanks to previous committee members, introduce new committee members, discuss moderation policy/current rotation
