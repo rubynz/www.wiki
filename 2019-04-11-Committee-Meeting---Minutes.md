@@ -35,7 +35,6 @@
     * Proposal: second Thursday of each month
       * **Reschedule if public holiday**
       * **Carried unanimously** 
-
 * Discuss publicizing minutes (Proposal from Merrin & Andrew)
   * Purpose: Accountability, involve community
   * Discussion on appropriate process for releasing in reasonable amount of time
@@ -48,7 +47,6 @@
     * **Carried unanimously**
     * Who to join: Anthony Laura Mathew Pete
     * Subcommittee to give proposal to full committee for approval
-
   * Moderation policy & assignments/rotation
     * Merrin explains previous setup (rotation) and moderation policy
     * Discussion on sharing moderation happenings in new moderation channel.
@@ -61,18 +59,15 @@
   * Discuss announcement; thanks to previous committee members, introduce new committee members, discuss moderation policy/current rotation
     * **Merrin to draft announcement for approval, everyone to give one sentence blurb**
     * Did not vote
-
 * Discuss strategic planning (Merrin)
   * Look at new opportunity. Assess risk. Make sure we have a clear idea of vision, and how we know we are achieving what we want to achieve.
   * Subcommittee: Merrin, Pete, Andrew, Anthony
   * **Motion to set up subcommittee for strategic planning**
     * **Motion carried unanimously**
-
 * Review slack integrations
   * **Merrin has added RSS feed for security channel**
   * **Andrew to remove unnecessary integrations**
   * Committee welcomed to suggest new integrations
-
 * General business
   * Discussion about resignations of Samuel and Charlie in previous committee
   * Discussion around moving committee forward with positivity, to create shared values to base community on
