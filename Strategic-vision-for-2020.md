@@ -1,4 +1,4 @@
-This is a strategic vision for Ruby NZ for 2019-2020. We will use this as a guide for the actions we take. 
+ This is a strategic vision for Ruby NZ for 2019-2020. We will use this as a guide for the actions we take. 
 
 Our charter specifies the following purposes:
 * Foster and support the Ruby programming language, its users, community and ecosystem in New Zealand;
