@@ -18,6 +18,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[IVHQ](https://www.volunteerhq.org/)|New Plymouth & Auckland|
 |[Lil Regie](https://lilregie.com/)|Wellington & Auckland|
 |[Loyalty NZ (Fly Buys)](https://www.loyalty.co.nz/)|Wellington & Auckland|
+|[Manuka Coalition](https://manuka.co)|Christchurch, remote|
 |[Melon Health](https://www.melonhealth.com/)|Wellington|
 |[NZX](https://www.nzx.com/)|Wellington|
 |[Optimal Workshop](https://www.optimalworkshop.com/)|Wellington|
