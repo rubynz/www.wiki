@@ -7,6 +7,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |---|---|
 |[90Seconds](http://90seconds.tv/)|Auckland|
 |[Abletech](https://abletech.nz/)|Wellington|
+|[Ackama](http://www.ackama.com/)|Wellington & Auckland|
 |[Boost](https://boost.co.nz/)|Wellington|
 |[Comprehensive Care](http://www.comprehensivecare.co.nz/)|Auckland|
 |[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
@@ -25,7 +26,6 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[ora](https://orahq.com)|Auckland|
 |[PaperKite](https://paperkite.co.nz)|Wellington|
 |[PocketSmith](https://www.pocketsmith.com)|Dunedin, Thames, remote|
-|[Ackama](http://www.ackama.com/)|Wellington & Auckland|
 |[Radio NZ](http://www.radionz.co.nz/)|Wellington|
 |[Redshield](https://www.redshield.co)|Wellington|
 |[Sailthru (Carnival)](http://carnival.io)|Wellington, New York, San Francisco|
