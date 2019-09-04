@@ -28,7 +28,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[PocketSmith](https://www.pocketsmith.com)|Dunedin, Thames, remote|
 |[Radio NZ](http://www.radionz.co.nz/)|Wellington|
 |[Redshield](https://www.redshield.co)|Wellington|
-|[RIP Global](https://www.ripglobal.com)|Wellington]
+|[RIP Global](https://www.ripglobal.com)|Wellington|
 |[Sailthru (Carnival)](http://carnival.io)|Wellington, New York, San Francisco|
 |[Springload](https://springload.co.nz/)|Wellington|
 |[Storypark](https://www.storypark.com)|Wellington|
