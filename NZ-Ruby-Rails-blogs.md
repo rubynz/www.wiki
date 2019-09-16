@@ -6,5 +6,6 @@ Personal blogs:
 Company blogs:
 * [Abletech](https://stories.abletech.nz/archive)
 * [Ackama](https://www.ackama.com/blog)
+* [Boost](https://www.boost.co.nz/blog)
 * [Flux](https://medium.com/humans-of-flux-federation)
 * [Trineo](https://www.trineo.com/blog)
