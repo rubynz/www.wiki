@@ -1,6 +1,7 @@
 ## Ruby in New Zealand
 
 - [Ruby/Rails companies in NZ](https://github.com/rubynz/www/wiki/Ruby-and-or-Rails-Companies-in-NZ)
+- [NZ Ruby/Rails blogs](https://github.com/rubynz/www/wiki/NZ-Ruby-rails-blogs)
 - [Ruby NZ strategic vision](https://github.com/rubynz/www/wiki/Strategic-vision-for-2020)
 
 ## Committee nominations
