@@ -8,4 +8,5 @@ Company blogs:
 * [Ackama](https://www.ackama.com/blog)
 * [Boost](https://www.boost.co.nz/blog)
 * [Flux](https://medium.com/humans-of-flux-federation)
+* [Optimal Workshop](https://blog.optimalworkshop.com/)
 * [Trineo](https://www.trineo.com/blog)
