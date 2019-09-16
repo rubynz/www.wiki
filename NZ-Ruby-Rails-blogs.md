@@ -2,6 +2,7 @@ If you sometimes blog about Ruby or Rails, add a link here!
 
 Personal blogs:
 * [Daniel Fone](http://daniel.fone.net.nz/blog)
+* [Tad Thorley](https://tad.thorley.dev/)
 
 Company blogs:
 * [Abletech](https://stories.abletech.nz/archive)
