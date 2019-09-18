@@ -1,4 +1,4 @@
-If you sometimes blog about Ruby and/or Rails, add a link here!
+If you're NZ-aligned and sometimes blog about Ruby and/or Rails, add a link here!
 
 Personal blogs:
 * [Daniel Fone](http://daniel.fone.net.nz/blog)
