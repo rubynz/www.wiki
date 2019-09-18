@@ -2,8 +2,10 @@ If you sometimes blog about Ruby and/or Rails, add a link here!
 
 Personal blogs:
 * [Daniel Fone](http://daniel.fone.net.nz/blog)
-* [Tad Thorley](https://tad.thorley.dev/)
+* [Dmitry Maksyoma](https://rubyclarity.com/)
 * [Walter McGinnis](http://waltermcginnis.com/)
+* [Raquel Moss](https://raquelmoss.com/)
+* [Tad Thorley](https://tad.thorley.dev/)
 
 Company blogs:
 * [Abletech](https://stories.abletech.nz/archive)
