@@ -8,6 +8,7 @@
 **Table of Contents**
 
 - [2019-11-03 Committee Meeting Minutes](#2019-11-03-committee-meeting-minutes)
+    - [Minutes](#minutes)
     - [Summary of Actions/Notable ideas/Further discussions required](#summary-of-actionsnotable-ideasfurther-discussions-required)
     - [Addendum #1](#addendum-1)
     - [Addendum #2](#addendum-2)
@@ -31,7 +32,7 @@
 
 **Opened:** 11.23am
 
-**Minutes:**
+## Minutes:
 
 - Discussing setup for this meeting
   - This is half-way point for this committee term
