@@ -7,3 +7,4 @@ This page serves as an index to the committee minutes released to the public. Fo
 * [2019-08-08 Committee meeting](https://github.com/rubynz/www/wiki/2019-08-08-Committee-Meeting)
 * [2019-09-12 Committee meeting](https://github.com/rubynz/www/wiki/2019-09-12-Committee-meeting)
 * [2019-10-10 Committee meeting](https://github.com/rubynz/www/wiki/2019-10-10-Committee-meeting)
+* [2019-11-03 Committee meeting](https://github.com/rubynz/www/wiki/2019-11-03-Committee-meeting)
