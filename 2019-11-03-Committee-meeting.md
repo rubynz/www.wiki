@@ -306,3 +306,5 @@ Assessment given in form of approximate average, and range of scores between 0 a
 
 ## Addendum #3
 
+[[https://github.com/rubynz/www/blob/gh-pages/images/retrospective-addendum-3.jpg]]
+
