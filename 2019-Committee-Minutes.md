@@ -11,3 +11,5 @@ This page serves as an index to the committee minutes released to the public. Fo
 * [2020-01-09 Committee meeting](https://github.com/rubynz/www/wiki/2020-01-09-Committee-meeting)
 * [2020-02-13 Committee meeting](https://github.com/rubynz/www/wiki/2020-02-13-Committee-meeting)
 * [2020-03-12 Committee meeting](https://github.com/rubynz/www/wiki/2020-03-12-Committee-meeting)
+* [2020-04-14 Committee meeting](https://github.com/rubynz/www/wiki/2020-04-14-Committee-meeting)
+* [2020-05-14 Committee meeting](https://github.com/rubynz/www/wiki/2020-05-14-Committee-meeting)
