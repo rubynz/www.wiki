@@ -13,3 +13,4 @@
 ## Committee meeting minutes
 
 - [2019](https://github.com/rubynz/www/wiki/2019-Committee-Minutes)
+- [2020](https://github.com/rubynz/www/wiki/2020-Committee-Minutes)
