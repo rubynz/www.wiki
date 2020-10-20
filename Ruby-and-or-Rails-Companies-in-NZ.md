@@ -11,7 +11,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Boost](https://boost.co.nz/)|Wellington|
 |[Comprehensive Care](http://www.comprehensivecare.co.nz/)|Auckland|
 |[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
-|[Flux Federation](https://fluxfederation.com/)|Wellington|
+|[Flux Federation](https://fluxfederation.com/)|Remote (NZ), Wellington & Auckland|
 |[GeoOp](https://www.geoop.co.nz)|Auckland|
 |[Goodnest](https://www.goodnest.co.nz)|Auckland|
 |[Harmoney](https://www.harmoney.co.nz/)|Auckland|
