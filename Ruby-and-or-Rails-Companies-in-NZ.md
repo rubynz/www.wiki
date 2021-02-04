@@ -13,6 +13,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
 |[Flux Federation](https://fluxfederation.com/)|Remote (NZ), Wellington & Auckland|
 |[GeoOp](https://www.geoop.co.nz)|Auckland|
+|[Glory League](https://gloryleague.basketball)|Auckland|
 |[Goodnest](https://www.goodnest.co.nz)|Auckland|
 |[Harmoney](https://www.harmoney.co.nz/)|Auckland|
 |[Hashbang](http://www.hashbang.co.nz/)|Wellington|
