@@ -35,6 +35,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[Sharesight](https://www.sharesight.com/)|Wellington|
 |[Springload](https://springload.co.nz/)|Wellington|
 |[Storypark](https://www.storypark.com)|Wellington|
+|[Techday](https://techday.com)|Auckland|
 |[ThunderMaps](https://www.thundermaps.com/)|Wellington|
 |[Trineo](https://trineo.co.nz/)|Christchurch, Auckland, Sydney, Boulder|
 |[vWork](https://www.vworkapp.com/)|Auckland|
