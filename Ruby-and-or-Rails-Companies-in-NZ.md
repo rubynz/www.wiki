@@ -8,6 +8,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 |[90Seconds](http://90seconds.tv/)|Auckland|
 |[Abletech](https://abletech.nz/)|Wellington|
 |[Ackama](http://www.ackama.com/)|Wellington & Auckland|
+|[AskYourTeam](https://www.askyourteam.com/careers)|Wellington & Hawke's Bay|
 |[Boost](https://boost.co.nz/)|Wellington|
 |[Comprehensive Care](http://www.comprehensivecare.co.nz/)|Auckland|
 |[Flick Electric Co.](https://www.flickelectric.co.nz/)|Wellington|
