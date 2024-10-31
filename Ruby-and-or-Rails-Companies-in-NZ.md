@@ -23,6 +23,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 | [Henry Schein One NZ](https://henryscheinone.co.nz)       | Auckland, remote                        | Y          |
 | [Hnry](https://hnry.co.nz)                                | Wellington                              | Y          |
 | [IVHQ](https://www.volunteerhq.org/)                      | New Plymouth & Auckland                 | N          |
+| [Kami](https://www.kamiapp.com/)                          | Auckland                                | N          |
 | [Lil Regie](https://lilregie.com/)                        | Wellington & Auckland                   | N          |
 | [Loyalty NZ (Fly Buys)](https://www.loyalty.co.nz/)       | Wellington & Auckland                   | Y          |
 | [Manuka Coalition](https://manuka.co)                     | Christchurch, remote                    | N          |
