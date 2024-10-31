@@ -9,6 +9,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 | [Abletech](https://abletech.nz/)                          | Wellington                              | Y          |
 | [Ackama](http://www.ackama.com/)                          | Wellington & Auckland                   | N          |
 | [AskYourTeam](https://www.askyourteam.com/careers)        | Wellington & Hawke's Bay                | Y          |
+| [Banque](https://banqer.co/)                              | Christchurch                            | N          |
 | [Boost](https://boost.co.nz/)                             | Wellington                              | Y          |
 | [Comprehensive Care](http://www.comprehensivecare.co.nz/) | Auckland                                | N          |
 | [DocSpring](https://docspring.com/).                      | Auckland                                | N          |
