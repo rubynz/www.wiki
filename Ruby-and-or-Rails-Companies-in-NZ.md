@@ -1,6 +1,6 @@
-Here is a list of companies in NZ who use Ruby and/or Rails day to day. This could be helpful for job hunters.
+Here is a list of companies in NZ who use Ruby and/or Rails day to day, which could be helpful for those seeking work or solutions.
 
-**This list is probably out of date.**<br />
+**This list is not always kept up to date and relies on input.**<br />
 **Listings here do not represent endorsement by the Ruby NZ community.**
 
 | Name                                                      | Location(s)                             | Accredited |
@@ -32,6 +32,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 | [NZX](https://www.nzx.com/)                               | Wellington                              | Y          |
 | [Optimal Workshop](https://www.optimalworkshop.com/)      | Wellington                              | Y          |
 | [ora](https://orahq.com)                                  | Auckland                                | N          |
+| [oVRcome](https://www.ovrcome.io/)                        | Christchurch                            | N          |
 | [PaperKite](https://paperkite.co.nz)                      | Wellington                              | N          |
 | [PocketSmith](https://www.pocketsmith.com)                | Dunedin, Thames, remote                 | N          |
 | [Radio NZ](http://www.radionz.co.nz/)                     | Wellington                              | N          |
@@ -42,5 +43,4 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 | [Storypark](https://www.storypark.com)                    | Wellington                              | Y          |
 | [Techday](https://techday.com)                            | Auckland                                | N          |
 | [ThunderMaps](https://www.thundermaps.com/)               | Wellington                              | N          |
-| [Trineo](https://trineo.co.nz/)                           | Christchurch, Auckland, Sydney, Boulder | N          |
 | [vWork](https://www.vworkapp.com/)                        | Auckland                                | Y          |
