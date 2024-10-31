@@ -11,6 +11,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day. This cou
 | [AskYourTeam](https://www.askyourteam.com/careers)        | Wellington & Hawke's Bay                | Y          |
 | [Boost](https://boost.co.nz/)                             | Wellington                              | Y          |
 | [Comprehensive Care](http://www.comprehensivecare.co.nz/) | Auckland                                | N          |
+| [DocSpring](https://docspring.com/).                      | Auckland                                | N          |
 | [Flick Electric Co.](https://www.flickelectric.co.nz/)    | Wellington                              | N          |
 | [Flux Federation](https://fluxfederation.com/)            | Remote (NZ), Wellington & Auckland      | Y          |
 | [GeoOp](https://www.geoop.co.nz)                          | Auckland                                | N          |
