@@ -40,6 +40,7 @@ Here is a list of companies in NZ who use Ruby and/or Rails day to day, which co
 | [RIP Global](https://www.ripglobal.com)                   | Wellington                              | N          |
 | [Sailthru (Carnival)](http://carnival.io)                 | Wellington, New York, San Francisco     | N          |
 | [Sharesight](https://www.sharesight.com/)                 | Wellington                              | N          |
+| [Spike@School](https://www.spikeatschool.co.nz/)          | Hamilton                                | N          |
 | [Storypark](https://www.storypark.com)                    | Wellington                              | Y          |
 | [Techday](https://techday.com)                            | Auckland                                | N          |
 | [ThunderMaps](https://www.thundermaps.com/)               | Wellington                              | N          |
